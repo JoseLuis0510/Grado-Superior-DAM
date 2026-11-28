@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Empresa>
+    <Empleado>
+        <Primer_nombre> Jesús </Primer_nombre>
+        <Apellido> Benitez </Apellido>
+        <Número_de_contacto> 648369911 </Número_de_contacto>
+        <Correo_electrónico> jesbetis889@gmail.com </Correo_electrónico>
+        <Dirección>
+            <Ciudad> San josé de La Rinconada </Ciudad>
+            <Estado> Sevilla </Estado>
+            <Zip> 31300 </Zip>
+        </Dirección>
+    </Empleado>
+    <Empleado>
+        <Primer_nombre> Sofía </Primer_nombre>
+        <Apellido> Gallardo </Apellido>
+        <Número_de_contacto> 699774531 </Número_de_contacto>
+        <Correo_electrónico> sofgall777@gmail.com </Correo_electrónico>
+        <Dirección>
+            <Ciudad> Brenes </Ciudad>
+            <Estado> Sevilla </Estado>
+            <Zip> 41310 </Zip>
+        </Dirección>
+    </Empleado>
+    <Empleado>
+        <Primer_nombre> Andrés </Primer_nombre>
+        <Apellido> Maqueda </Apellido>
+        <Número_de_contacto> 455788900 </Número_de_contacto>
+        <Correo_electrónico> titoandres2727@gmail.com </Correo_electrónico>
+        <Dirección>
+            <Ciudad> Burguillo </Ciudad>
+            <Estado> Sevilla </Estado>
+            <Zip> 41220 </Zip>
+        </Dirección>
+    </Empleado>
+</Empresa>

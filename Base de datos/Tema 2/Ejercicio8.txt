@@ -1,0 +1,32 @@
+Ejercicio8 Jose Luis Navarro y Pablo Cruz.
+
+create table IF NOT EXISTS Autores (
+id_autor INT PRIMARY KEY AUTO INCREMENT,
+nombre_completo VARCHAR (150) NOT NULL,
+email VARCHAR (100) NOT NULL UNIQUE)
+
+ENGINE=InnoDB;
+
+create table IF NOT EXISTS Articulos (
+id_articulo INT PRIMARY KEY AUTO_INCREMENT,
+titulo VARCHAR (200) NOT NULL,
+contenido TEXT NULL,
+fecha_pub DATE NOT NULL,
+id_autor INT NOT NULL,
+
+CONSTRAINT fk_articulo_autor FOREIGN KEY (id_autor) REFERENCES Autores (id_autor))
+
+ENGINE=InnoDB;
+
+1. Cambio de Nomenclatura: RENAME TABLE Autores TO Escritores;
+2. Nuevos Datos del Escritor: ALTER TABLE Escritores ADD COLUMN pais_de_origen VARCHAR(100) NOT NULL;
+3. Ampliación de Título: ALTER TABLE Articulos MODIFY COLUMN titulo VARCHAR(255) NOT NULL;
+4. Claridad en las Fechas: ALTER TABLE Articulos RENAME COLUMN fecha_pub TO fecha_publicacion;
+5. Eliminación de Datos Sensibles: ALTER TABLE Escritores DROP COLUMN email;
+6. Control de Contenido: ALTER TABLE Articulos MODIFY COLUMN contenido TEXT NOT NULL;
+7. Flexibilizar la Autoría: ALTER TABLE Articulos DROP FOREIGN KEY fk_articulo_autor;
+	ALTER TABLE Articulos 
+	ADD CONSTRAINT fk_articulo_autor 
+	FOREIGN KEY (id_autor) REFERENCES Escritores(id_autor) 
+	ON DELETE SET NULL;
+8. Documentación de la Tabla: ALTER TABLE Articulos COMMENT = 'Almacena el contenido de las entradas del blog';

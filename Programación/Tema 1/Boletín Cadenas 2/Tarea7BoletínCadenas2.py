@@ -1,0 +1,12 @@
+nombre = input("Escribe tu nombre:")
+apellido1 = input("Escribe tu primer apellido:")
+apellido2 = input("Escribe tu segundo apellido:")
+while len (nombre) > 1 and len (apellido1) > 1 and len (apellido2) > 1:
+    Nombre = nombre[0].upper() + nombre[1:len(nombre)-1].lower() + nombre[len(nombre)-1].upper()
+    Apellido1 = apellido1[0].upper() + apellido1[1:len(apellido1)-1].lower() + apellido1[len(apellido1)-1].upper()
+    Apellido2 = apellido2[0].upper() + apellido2[1:len(apellido2)-1].lower() + apellido2[len(apellido2)-1].upper()
+    print("Tu nombre es:", Nombre, Apellido1, Apellido2)
+    nombre = input("Escribe tu nombre:")
+    apellido1 = input("Escribe tu primer apellido:")
+    apellido2 = input("Escribe tu segundo apellido:")
+print("Fin")

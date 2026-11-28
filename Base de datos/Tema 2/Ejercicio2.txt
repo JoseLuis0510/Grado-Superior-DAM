@@ -1,0 +1,2 @@
+Ejercicio2
+create table IF NOT EXISTS Autores ( id_autor INT PRIMARY KEY AUTO_INCREMENT COMMENT "Clave primaria autogenerada para el autor", nombre_completo VARCHAR(255) NOT NULL, seudonimo VARCHAR(100) UNIQUE NULL COMMENT "alias del autor, debe ser único si no es nulo", nacionalidad VARCHAR(50) DEFAULT "Desconocida", ano_nacimiento SMALLINT NULL, esta_vivo TINYINT(1) NOT NULL, biografía TEXT NULL);

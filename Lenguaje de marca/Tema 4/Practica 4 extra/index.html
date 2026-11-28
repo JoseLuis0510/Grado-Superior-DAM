@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> IES TG - Departamento de Informática. </title>
+    <style>
+    th, td {
+    border: 1px solid black;
+    }
+    table {
+        border: 1px solid black;
+    }
+    </style>
+</head>
+<body>
+    <h1> IES TG </h1>
+    <h2> Departamento de informática </h2>
+    <p> Bienvenidos a la web del <b> Departamento de Informática </b> IES TG. Aquí encontrarás información sobre los <i> ciclos formativos</i> que impartimos, el horario de clases y la forma de ponerte en contacto con nosotros. </p>
+    <img src="instituto.png" alt="instituto" width="450" height="300">
+    <p> Menú: <a href="#" id="ciclos"> Ciclos </a> | <a href="#" id="matricula"> Matrícula </a> | <a href="#" id="horario"> Horario </a> | <a href="contacto.html" id="contacto"> Contactos </a> </p>
+    <hr>
+    <h2> Nuestros ciclos formativos </h2>
+    <ul>
+        <li> Grado Medio </li>
+        <ul>
+            <li> Sistemas Microinformáticos y Redes (SMR) </li>
+        </ul>
+    </ul>
+    <ul>
+        <li> Grado Superior </li>
+        <ul>
+            <li> Desarrollo de Aplicaciones Multiplataforma (DAM) </li>
+            <li> Desarrollo de Aplicaciones Web (DAW) </li>
+            <li> Administración de Sistemas Informáticos en Red (ASIR) </li>
+        </ul>
+    </ul>
+    <h2> Cómo matricularse </h2>
+    <ol>
+        <li> Consulta las fechas en la web de la <a href="#" id="consejeria" target="_blank"> Consejería de Educación. </a> </li>
+        <li> Rellena la solicitud de admisión. </li>
+        <li> Consulta las listas de admitidos. </li>
+        <li> Formaliza la matrícula en la secretaría del centro. </li>
+    </ol>
+    <h2> Horario de 1ºDAM </h2>
+    <table>
+    <table>
+        <caption> Horario de mañana 1º DAM </caption>
+        <tbody>
+            <tr>
+                <th rowspan="2"> Horas </th>
+                <th colspan="5"> Dias de la semana </th>
+            </tr>
+        
+            <tr>
+                <th> Lunes </th>
+                <th> Martes </th>
+                <th> Miercoles </th>
+                <th> Jueves </th>
+                <th> Viernes </th>
+            </tr>
+            <tr> 
+                <td> 08:15-09:15 </td>
+                <td rowspan="2"> Programacion </td>
+                <td> Bases de datos </td>
+                <td> Lenguaje de marcas </td>
+                <td> Entornos de desarrollo </td>
+                <td rowspan="2"> Sistemas informáticos </td>
+            </tr>
+            <tr>
+                <td> 09:15-10:15 </td>
+                <td> Lenguajes de marcas </td>
+                <td> Bases de datos </td>
+                <td> Programación </td>
+            </tr>
+            <tr>
+                <td> 10:15-10:45 </td>
+                <th colspan="5"> Recreo </th>
+            </tr>
+            <tr> 
+                <td> 10:45-11:45 </td>
+                <td> Sistemas informáticos </td>
+                <td> Programacion </td>
+                <td> Entornos de desarrollo </td>
+                <td> Bases de datos </td>
+                <td> Lenguaje de marcas </td>
+            </tr>
+            <!-- ¿por que la fila de 9:15 tiene solo 3 celdas <td> y la de 8:15 tiene 5? Porque las dos celdas de las 8:15, la de programacion y sistemas informaticos cubren dos filas, osea que ocupan dos filas de las 9:15-->
+        </tbody>
+    </table>
+    <hr>
+    <br>
+    <p>
+    IES TG - Departamento de Informática
+    <br>
+    ¿Tienes dudas? <a href="contacto.html" id="escribenos"> Escribenos </a>
+    <br>
+    &copy; 2026
+    </p>
+</body>
+</html>

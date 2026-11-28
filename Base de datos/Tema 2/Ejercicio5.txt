@@ -1,0 +1,9 @@
+Ejercicio5
+create table IF NOT EXISTS Categorias(
+id_categorias INT AUTO_INCREMENT PRIMARY KEY,
+nombre_categoria VARCHAR (250) NOT NULL UNIQUE,
+descripcion TEXT NULL, 
+id_categoria_padre INT NULL, 
+CONSTRAINT fk_categoria_padre
+	FOREIGN KEY (id_categoria_padre) REFERENCES Categorias (id_categorias)
+	ON DELETE SET NULL ); 

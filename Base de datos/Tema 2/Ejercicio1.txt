@@ -1,0 +1,2 @@
+Ejercicio1
+create table DatosCursoOnline (numero_curso TINYINT, titulo VARCHAR(250), descripción TEXT, fecha_creacion DATE, proxima_sesion DATETIME, precio DECIMAL(4, 2), alumnos_max SMALLINT, disponibilidad_curso TINYINT(1), dificultad_curso ENUM('Principiante', 'Intermedio', 'Avanzado'));

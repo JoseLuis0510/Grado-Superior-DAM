@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Contacto </h1>
+    <a href="index.html"> Volver al inicio </a>
+    <p> Buenas esta es la pagina de contacto donde puedes configurar tus datos. </p>
+    <form method="post" action="#"> 
+        <fieldset>
+            <legend> Datos personales </legend>
+
+            <label for="nombre">
+                Nombre:
+                <input type= "text" name="nombre" id="nombre" size="30">
+            </label>
+            <br>
+            <label for="apellidos">
+                Apellidos:
+                <input type= "text" name="apellidos" id="apellidos" size="40">
+            </label>
+            <br>
+            <label for="correo_electronico">
+                Correo electronico:
+                <input type= "text" name="correo_electronico" id="correo_electronico" size="40">
+            </label>
+            <br>
+            <label for="telefono">
+                Telefono:
+                <input type= "text" name="telefono" id="telefono" maxlength="9">
+            </label>
+        </fieldset>
+        <fieldset>
+            <legend> Tu consulta </legend>
+
+            <label for="ciclo">
+                Ciclo que te interesa
+                <select name="Ciclo" id="ciclo">
+                    <option label="SMR"> </option>
+                    <option label="DAM" selected> </option>
+                    <option label="DAW"> </option>
+                    <option label="ASIR"> </option>
+                </select>
+            </label>
+            <br>
+            <label for="consulta">
+                Tipo de consulta:
+                <br>
+                Informacion <input type="radio" id="consulta" value="Informacion" checked>
+                <br>
+                Matricula <input type="radio" id="consulta" value="Matricula">
+                <br>
+                Otra <input type="radio" id="consulta" value="Otra">
+            </label>
+            <br>
+            <label for="conocido">
+                ¿Como nos has conocido?
+                <br>
+                <input type = "checkbox" id="conocido"> Internet
+                <input type = "checkbox" id="conocido"> Amigos
+                <input type = "checkbox" id="conocido"> Redes sociales
+            </label>
+            <br>
+            <label for="mensaje">
+                Mensaje:
+                <br>
+                <textarea id="mensaje" rows="5" cols="50"> </textarea>
+            </label>
+        </fieldset>
+        <label for="politica_privacidad">
+            <input type="checkbox" id="politica_privacidad"> Acepto la politica de privacidad
+        </label>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar">
+    </form>
+</body>
+</html>

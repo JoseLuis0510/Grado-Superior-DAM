@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Alumnos_de_clase>
+    <Alumno nombre="Jaime" apellidos="Hernandez Romero" edad="17" dirección="Burguillos" curso="1ºBachillerato"> </Alumno>
+    <Alumno nombre="Rocio" apellidos="Catillo Camino" edad="18" dirección="La Rinconada" curso="2ºBachillerato"> </Alumno>
+    <Alumno nombre="Adrian" apellidos="Pozo Durán" edad="19" dirección="La Algaba" curso="1ºDAM"> </Alumno>
+</Alumnos_de_clase>

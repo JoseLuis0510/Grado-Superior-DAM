@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        td {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: cyan; font-weight: bold; color: purple; font-size: 20px;
+        }
+        th {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: cyan; text-decoration: underline; font-weight: bold; font-style: italic; color: orange; font-size: 30px;
+        }
+
+        
+        td:nth-child(even) {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: yellow; font-weight: bold; color: purple; font-size: 20px;
+        }
+        th:nth-child(even) {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: yellow; text-decoration: underline; font-weight: bold; font-style: italic; color: orange; font-size: 30px;
+        }
+
+
+        td:nth-child(1):hover {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: black; font-weight: bold; color: purple; font-size: 20px; height: 30px; width: 30px;
+        }
+        th:nth-child(1):hover {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: black; text-decoration: underline; font-weight: bold; font-style: italic; color: orange; font-size: 30px; height: 30px; width: 30px;
+        }
+
+
+        td:nth-child(3):hover {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: cyan; font-weight: bold; color: purple; font-size: 20px; cursor: pointer;
+        }
+        th:nth-child(3):hover {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: cyan; text-decoration: underline; font-weight: bold; font-style: italic; color: orange; font-size: 30px; cursor: pointer;
+        }
+        td:nth-child(3):active {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: brown; font-weight: bold; color: purple; font-size: 20px; transform: rotate(360deg);
+        }
+        th:nth-child(3):active {
+            border: 1px solid red; vertical-align: middle; text-align: center; background-color: brown; text-decoration: underline; font-weight: bold; font-style: italic; color: orange; font-size: 30px; transform: rotate(360deg);
+        }
+
+        table {
+            width: 100vw; border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tbody>
+            <tr>
+                <th> Planeta </th>
+                <th class="cuartaYsegunda"> Distancia al Sol </th>
+                <th> Masa </th>
+                <th class="cuartaYsegunda"> Satélites </th>
+            </tr>
+            <tr> 
+                <td> Mercurio </td>
+                <td class="cuartaYsegunda"> 57.9 millones de km </td>
+                <td> 3.30 x 10^23 kg </td>
+                <td class="cuartaYsegunda"> Ninguno </td>
+            </tr>
+            <tr>
+                <td> Venus </td>
+                <td class="cuartaYsegunda"> 108.2 millones de km </td>
+                <td> 4.87 x 10^24 kg </td>
+                <td class="cuartaYsegunda"> Ninguno </td>
+            </tr>
+            <tr> 
+                <td> Tierra </td>
+                <td class="cuartaYsegunda"> 149.6 millones de km </td>
+                <td> 5.97 x 10^24 kg </td>
+                <td class="cuartaYsegunda"> Luna </td>
+            </tr>
+            <tr> 
+                <td> Marte </td>
+                <td class="cuartaYsegunda"> 227.9 millones de km </td>
+                <td> 6.42 x 10^23 kg </td>
+                <td class="cuartaYsegunda"> Fobos, Deimos </td>
+            </tr>
+            <tr> 
+                <td> Júpiter </td>
+                <td class="cuartaYsegunda"> 778.5 millones de km </td>
+                <td> 1.90 x 10^27 kg </td>
+                <td class="cuartaYsegunda"> Ío, Europa, Ganímedes </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

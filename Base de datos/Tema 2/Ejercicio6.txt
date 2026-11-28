@@ -1,0 +1,26 @@
+Ejercicio6
+create table IF NOT EXISTS Peliculas(
+id_pelicula INT PRIMARY KEY AUTO_INCREMENT,
+titulo VARCHAR(250) NOT NULL,
+anio_estreno INT CHECK (anio_estreno > 1000 and anio_estreno < 9999));
+
+create table IF NOT EXISTS Actores(
+id_actor INT PRIMARY KEY AUTO_INCREMENT,
+nombre_actor VARCHAR(250) NOT NULL,
+fecha_nacimiento DATE NULL);
+
+create table IF NOT EXISTS Reparto(
+id_pelicula INT NOT NULL,
+id_actor INT NOT NULL,
+PRIMARY KEY (id_pelicula, id_actor),
+personaje VARCHAR (200) NULL,
+
+CONSTRAINT fk_reparto_pelicula
+FOREIGN KEY (id_pelicula) REFERENCES Peliculas (id_pelicula)
+ON DELETE CASCADE, 
+
+CONSTRAINT fk_reparto_actor
+FOREIGN KEY (id_actor) REFERENCES Actores (id_actor)
+ON DELETE CASCADE
+);
+

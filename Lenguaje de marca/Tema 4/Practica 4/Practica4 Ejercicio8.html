@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="get" action="">
+        <fieldset>
+            <legend> Datos personales </legend>
+            <p>
+                Usuario:
+                <br>
+                <input type = "text" name="usuario">
+            </p>
+            <p>
+                Departamento:
+                <br>
+                <select name="departamento">
+                    <option label="Informatica"> </option>
+                    <option label="Comunicaciones"> </option>
+                </select>
+            </p>
+            <p>
+                Descripcion:
+                <br>
+                <textarea id="Descripcion:" name="descripcion" rows="6" cols="50" placeholder="Describa la incidencia..."></textarea>
+            </p>
+            <p>
+                Contraseña: 
+                <br>
+                <input type = "password" name="contraseña">
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend> Botones de reset y envio: </legend>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Resetear">
+        </fieldset>
+    </form>
+</body>
+</html>

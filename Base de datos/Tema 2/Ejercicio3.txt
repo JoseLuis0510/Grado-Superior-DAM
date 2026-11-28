@@ -1,0 +1,5 @@
+Ejercicio3
+create table LineasDeFacturas ( id_factura INT NOT NULL, num_linea SMALLINT NOT NULL, descripcion_producto VARCHAR(255) NOT NULL, cantidad_de_unidades_compradas INT NOT NULL CHECK (cantidad_de_unidades_compradas > 0), precio_unidad DECIMAL (10,2) NOT NULL CHECK (precio_unidad >= 0), importe_bruto DECIMAL (10,2) GENERATED ALWAYS AS (cantidad_de_unidades_compradas * precio_unidad) STORED, 
+fecha_oferta_inicio DATE NULL, fecha_oferta_fin DATE NULL, 
+PRIMARY KEY (id_factura, num_linea),
+CONSTRAINT chk_fechas_ofertas CHECK (fecha_oferta_fin IS NULL OR fecha_oferta_inicio IS NULL OR fecha_oferta_fin >= fecha_oferta_inicio));

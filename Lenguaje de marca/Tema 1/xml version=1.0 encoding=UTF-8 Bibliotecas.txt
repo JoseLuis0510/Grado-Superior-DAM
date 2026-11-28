@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bibliotecas>
+	<Sevilla>
+		<libro1> </libro1>
+		<libro2> </libro2>
+	</Sevilla>
+	<Málaga>
+		<libro1> </libro1>
+		<libro2> </libro2>
+	</Málaga>
+	<Granada>
+		<libro1> </libro1>
+		<libro2> </libro2>
+	</Granada>
+</Bibliotecas>

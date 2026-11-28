@@ -1,0 +1,19 @@
+Ejercicio4
+
+create table Editorial(
+id_editorial INT AUTO_INCREMENT PRIMARY KEY UNIQUE COMMENT 'Identificador único y automático para cada editorial',
+nombre_editorial VARCHAR (250) UNIQUE,
+ciudad  VARCHAR(250) NULL);
+
+create table IF NOT EXISTS Libros (
+id_libro INT AUTO_INCREMENT PRIMARY KEY UNIQUE COMMENT 'Identificador único y automático para cada libro',
+isbn CHAR(13) NOT NULL UNIQUE,
+titulo VARCHAR(250) NOT NULL,
+anio_publicacion INT CHECK (anio_publicacion > 1000),
+precio DECIMAL (8, 2)  NOT NULL CHECK (precio > 0),
+id_editorial INT  COMMENT 'Identificador único y automático para cada editorial pero en la tabla de libros',
+
+CONSTRAINT fk_libros_editorial
+	FOREIGN KEY (id_editorial) REFERENCES Editorial(id_editorial)
+)
+ENGINE=InnoDB CHARSET=utf8mb4;

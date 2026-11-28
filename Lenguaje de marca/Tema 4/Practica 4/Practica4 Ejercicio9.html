@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="get" action="">
+        <h1> Formulario de registro </h1>
+        <p>
+            Nombre:
+            <input type = "text" name="nombre">
+        </p>
+        <p>
+            Apellidos:
+            <input type = "text" name="apellidos">
+        </p>
+        <p>
+            Sexo: <input type = "radio" name="hombre" value="H">Hombre
+                  <input type = "radio" name="mujer" value="M">Mujer
+        </p>
+        <p>
+            Correo:
+            <input type = "email" name="correo">
+        </p>
+        <p>
+            Poblacion:    
+            <br>
+            <select name="poblacion">
+                <option label="Alicante"> </option>
+                <option label="Andalucia"> </option>
+                <option label="Madrid"> </option>
+                <option label="Barcelona"> </option>
+            </select>
+        </p>
+        <p>
+            Descripcion:
+            <textarea id="Descripcion:" name="descripcion" rows="6" cols="50" placeholder=""></textarea>
+        </p>
+        <p>
+            <input type = "checkbox" name="info"> Deseo recibir informacion sobre novedades y ofertas
+            <br>
+            <input type = "checkbox" name="condiciones"> Declaro haber leido y aceptar las condiciones generales del programa y la normativa sobre proteccion de datos
+        </p>
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>

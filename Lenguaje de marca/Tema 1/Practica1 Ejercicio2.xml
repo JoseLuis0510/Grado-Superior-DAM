@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Animales_mamíferos>
+    <Animal_mamífero> 
+        <nombre> Gato </nombre> 
+        <clase> Siames </clase>
+        <órden> Carnívoro </órden> 
+        <hábitat> Hogar doméstico </hábitat> 
+    </Animal_mamífero> 
+    <Animal_mamífero> 
+        <nombre> Perro </nombre>
+        <clase> Bulldog </clase>
+        <órden> Carnívoro </órden> 
+        <hábitat> Hogar doméstico </hábitat> 
+    </Animal_mamífero> 
+    <Animal_mamífero> 
+        <nombre> Oso </nombre>
+        <clase> Pardo </clase>
+        <órden> Omnívoro </órden>
+        <hábitat> Bosque </hábitat>
+    </Animal_mamífero>
+    <Animal_mamífero> 
+        <nombre> Jirafa </nombre>
+        <clase> Del norte </clase>
+        <órden> Hervívoro </órden> 
+        <hábitat> Sabana </hábitat>
+    </Animal_mamífero> 
+</Animales_mamíferos>

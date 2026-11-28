@@ -1,0 +1,28 @@
+Ejercicio7
+create table IF NOT EXISTS Alumnos(
+id_alumno INT PRIMARY KEY AUTO_INCREMENT,
+nombre_alumno VARCHAR(150) NOT NULL);
+
+create table IF NOT EXISTS Curso(
+id_curso INT PRIMARY KEY AUTO_INCREMENT,
+nombre_curso VARCHAR(150) NOT NULL);
+
+create table IF NOT EXISTS Profesores(
+id_profesor INT PRIMARY KEY AUTO_INCREMENT,
+nombre_profesor VARCHAR(150) NOT NULL);
+
+create table IF NOT EXISTS Inscripciones(
+id_inscripcion INT PRIMARY KEY AUTO_INCREMENT,
+id_alumno INT NOT NULL,
+id_curso INT NOT NULL,
+id_ profesor INT NOT NULL,
+fecha_inscripcion DATE NOT NULL DEFAULT (CURRENT_DATE),
+calificacion_final DECIMAL(4, 2) NULL,
+codigo_inscripcion VARCHAR(50) GENERATED ALWAYS AS (CONCAT(‘CUR’, id_curso, ‘ALU’, id_alumno, ‘-’, YEAR(fecha_inscripcion))) STORED,
+
+CONSTRAINT fk_inscripcion_alumno FOREIGN KEY (id_alumno) REFERENCE Alumnos (id_alumno)
+CONSTRAINT fk_inscripcion_curso FOREIGN KEY (id_curso) REFERENCE Cursos (id_curso)
+CONSTRAINT fk_inscripcion_profesor FOREIGN KEY (id_profesor) REFERENCE Profesor (id_profesor)
+CONSTRAINT fk_inscripcion_alumno CHECK (calificacion_final IS NULL OR calificacion_final BETWEEN 0.00 AND 10.00)
+);
+

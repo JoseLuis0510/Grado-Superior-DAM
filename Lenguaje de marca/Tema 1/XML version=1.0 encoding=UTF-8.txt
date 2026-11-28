@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<persona>
+	<ciudad>              </ciudad>
+	<fecha_de_nacimiento>
+		<día>         </día>
+		<mes>         </mes>
+		<año>         </año>
+	</fecha_de_nacimiento>
+	<mujer>               </mujer>
+        <nombre>              </nombre>
+</persona>
