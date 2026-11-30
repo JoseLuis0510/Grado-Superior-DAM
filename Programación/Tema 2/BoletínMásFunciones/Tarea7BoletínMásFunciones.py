@@ -6,7 +6,7 @@ def recibirListaCadenas():
 def sinCadenasNoRepetidas(lista):
     listaSinRepetir = []
     for i in range (len(lista)):
-        while lista[i] not in listaSinRepetir:
+        if lista[i] not in listaSinRepetir:
             listaSinRepetir.append(lista[i])
     return listaSinRepetir
 
