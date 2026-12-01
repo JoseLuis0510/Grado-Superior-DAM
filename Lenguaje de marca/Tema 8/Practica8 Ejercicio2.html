@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+    <meta name="author" content="Jesús Fernández Toledo" /> 
+    <meta charset="UTF-8"> 
+    <link rel="stylesheet" type="text/css" href="style6.css"> 
+    <title>Ejercicio 6</title> 
+    <style>
+        #contenedor {
+            width: 80%;
+            max-width: 950px;
+        }
+        #cabecera {
+            font-size: 2em;
+            margin-bottom: 0.5em;
+        }
+        #menu {
+            margin-bottom: 2em;
+        }
+        #menu ul {
+            display: flex; 
+            list-style: none; 
+            gap: 20px;
+        }
+        #menu a {
+            color: blue; 
+            text-decoration: none; 
+        }
+        #menu a:hover {
+            color: black;
+        }
+        #contenido {
+            background-color: grey; 
+            border: 3px solid red;
+            color: white;
+        }
+        .articulo h2 {
+            color: red;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        </style>
+</head> 
+<body> 
+    <!--Contenedor--> 
+    <div id="contenedor"> 
+            <!--Cabecera--> 
+        <div id="cabecera">
+            <div id="logo"> 
+                <h2>LOGOTIPO</h2> 
+            </div> 
+        </div> 
+        <!--/Cabecera--> 
+        <!--Menú Principal--> 
+        <div id="menu"> 
+            <ul> 
+                <li><a href="#">Inicio</a></li> 
+                <li><a href="#">Sobre Nosostros</a></li> 
+                <li><a href="#">Contacto</a></li> 
+            </ul> 
+        </div> 
+        <!--/Menú Principal--> 
+        <!--Contenido--> 
+        <div id="contenido"> 
+            <div class="articulo"> 
+                <h2>Provincias Castilla-La Mancha</h2> 
+                <p>Albacete</p> 
+                <p>Ciudad Real</p> 
+                <p>Cuenca</p> 
+                <p>Guadalajara</p> 
+                <p>Toledo</p> 
+                <p><a href="#">Seguir Leyendo ...</a></p> 
+            </div> 
+        </div>
+        <!--/Contenido--> 
+    </div> 
+    <!--/Contenedor--> 
+</body> 
+</html> 
