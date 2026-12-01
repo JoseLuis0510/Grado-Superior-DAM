@@ -3,7 +3,7 @@
 def printLeeOpcMenu():
     opcion = ""
     fase = ""
-    datosEquipos = [[0,0],[0,0],[0,0]]
+    datosEquipos = [0, 0, 0, 0, 0, 0]
     
     while opcion != "S":
         print("R) Registrar puntuaciones de equipo")
@@ -49,8 +49,8 @@ def registroPuntuaciones(fase, datosEquipo):
                 listaPuntosInicial.append(puntos)
                 equipos = ""
                 puntos = 0
-                datosEquipo[0][0]=listaEquiposInicial
-                datosEquipo[0][1]=listaPuntosInicial
+                datosEquipo[0]=listaEquiposInicial
+                datosEquipo[1]=listaPuntosInicial
 
         case "semifinal":
             n = 4
@@ -63,8 +63,8 @@ def registroPuntuaciones(fase, datosEquipo):
                 listaPuntosSemi.append(puntos)
                 equipos = ""
                 puntos = 0
-                datosEquipo[1][0]=listaEquiposSemi
-                datosEquipo[1][1]=listaPuntosSemi
+                datosEquipo[2]=listaEquiposSemi
+                datosEquipo[3]=listaPuntosSemi
 
         case "final":
             n = 2
@@ -77,12 +77,9 @@ def registroPuntuaciones(fase, datosEquipo):
                 listaPuntosFinal.append(puntos)
                 equipos = ""
                 puntos = 0
-                datosEquipo[2][0]=listaEquiposFinal
-                datosEquipo[2][1]=listaPuntosFinal
-
+                datosEquipo[4]=listaEquiposFinal
+                datosEquipo[5]=listaPuntosFinal
     return datosEquipo
-
-#listaEquiposInicial, listaPuntosInicial... = registroPuntuaciones(fase)[0], [1]...
 
 printLeeOpcMenu()
 print("Saliendo")

@@ -3,9 +3,11 @@
 def printLeeOpcMenu():
     opcion = ""
     fase = ""
-    listaInicial = [] #len(listaInicial) = 8, listaInicial = [[n1,n2,...n8], [p1, p2,...p8]]
-    listaSemifinal = [] #len(listaSemifinal) = 4 [[n1, n2,...n4], [p1, p2,...p4]]
-    listaFinal = [] #len(listaInicial) = 2 [[n1, n2], [p1, p2]]
+    datosEquipos = [0, 0, 0, 0, 0, 0]
+    listaInicial =[0, 0] #len(listaInicial) = 8, listaInicial = [[n1,n2,...n8], [p1, p2,...p8]]
+    listaSemifinal = [0, 0] #len(listaSemifinal) = 4 [[n1, n2,...n4], [p1, p2,...p4]]
+    listaFinal = [0, 0] #len(listaInicial) = 2 [[n1, n2], [p1, p2]]
+    
     while opcion != "S":
         print("R) Registrar puntuaciones de equipo")
         print("L) Listar equipos y su puntuación por fase")
@@ -25,13 +27,13 @@ def printLeeOpcMenu():
         match opcion:
             case "R":
                 fase = cuálEsLaFase()
-                datosEquipos = registroPuntuaciones(fase)
-                listaInicial.append(datosEquipos[0])
-                listaInicial.append(datosEquipos[1])
-                listaSemifinal.append(datosEquipos[2])
-                listaSemifinal.append(datosEquipos[3])
-                listaFinal.append(datosEquipos[4])
-                listaFinal.append(datosEquipos[5])
+                datosEquipos = registroPuntuaciones(fase, datosEquipos)
+                listaInicial[0] = datosEquipos[0]
+                listaInicial[1] = datosEquipos[1]
+                listaSemifinal[0] = datosEquipos[2]
+                listaSemifinal[1] = datosEquipos[3]
+                listaFinal[0] = datosEquipos[4]
+                listaFinal[1] = datosEquipos[5]
                 print(listaInicial, listaSemifinal, listaFinal)
                 print("===========================================")
                 print("Datos registrados correctamente")
@@ -43,17 +45,12 @@ def cuálEsLaFase():
         fase = input("Dime una fase correcta (inicial, semifinal o final):").lower()
     return fase
 
-def registroPuntuaciones(fase):
-    listaEquiposInicial = []
-    listaPuntosInicial = []
-    listaEquiposSemi = []
-    listaPuntosSemi = []
-    listaEquiposFinal = []
-    listaPuntosFinal = []
-
+def registroPuntuaciones(fase, datosEquipo):
     match fase:
         case "inicial":
             n = 8
+            listaEquiposInicial = []
+            listaPuntosInicial = []
             for i in range (n):
                 equipos = input("Dime el nombre del equipo:")
                 puntos = int(input("Dime sus puntos:"))
@@ -61,9 +58,13 @@ def registroPuntuaciones(fase):
                 listaPuntosInicial.append(puntos)
                 equipos = ""
                 puntos = 0
+                datosEquipo[0]=listaEquiposInicial
+                datosEquipo[1]=listaPuntosInicial
 
         case "semifinal":
             n = 4
+            listaEquiposSemi = []
+            listaPuntosSemi = []
             for i in range (n):
                 equipos = input("Dime el nombre del equipo:")
                 puntos = int(input("Dime sus puntos:"))
@@ -71,9 +72,13 @@ def registroPuntuaciones(fase):
                 listaPuntosSemi.append(puntos)
                 equipos = ""
                 puntos = 0
+                datosEquipo[2]=listaEquiposSemi
+                datosEquipo[3]=listaPuntosSemi
 
         case "final":
             n = 2
+            listaEquiposFinal = []
+            listaPuntosFinal = []
             for i in range (n):
                 equipos = input("Dime el nombre del equipo:")
                 puntos = int(input("Dime sus puntos:"))
@@ -81,11 +86,9 @@ def registroPuntuaciones(fase):
                 listaPuntosFinal.append(puntos)
                 equipos = ""
                 puntos = 0
-
-    return [listaEquiposInicial, listaPuntosInicial, 
-            listaEquiposSemi, listaPuntosSemi,
-            listaEquiposFinal, listaPuntosFinal]
-#listaEquiposInicial, listaPuntosInicial... = registroPuntuaciones(fase)[0], [1]...
+                datosEquipo[4]=listaEquiposFinal
+                datosEquipo[5]=listaPuntosFinal
+    return datosEquipo
 
 printLeeOpcMenu()
 print("Saliendo")
