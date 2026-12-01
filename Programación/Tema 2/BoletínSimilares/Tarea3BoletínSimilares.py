@@ -33,9 +33,11 @@ def decimalABinario (numero):
         resto = numeroDividido % 2
         numeroDividido = numeroDividido // 2
         listaResto.append(resto)
+    listaRestoBien = ""
     for i in range (len(listaResto)-1, -1, -1):
-        print(listaResto[i])
-    return listaResto
+        listaRestoBien = listaRestoBien + str(listaResto[i])
+    return listaRestoBien
+
 
 printLeeOpcMenu()
 print("Saliendo")
