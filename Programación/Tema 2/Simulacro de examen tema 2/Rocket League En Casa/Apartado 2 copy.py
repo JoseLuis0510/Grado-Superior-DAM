@@ -3,7 +3,9 @@
 def printLeeOpcMenu():
     opcion = ""
     fase = ""
-
+    listaInicial = [] #len(listaInicial) = 8, listaInicial = [[n1,n2,...n8], [p1, p2,...p8]]
+    listaSemifinal = [] #len(listaSemifinal) = 4 [[n1, n2,...n4], [p1, p2,...p4]]
+    listaFinal = [] #len(listaInicial) = 2 [[n1, n2], [p1, p2]]
     while opcion != "S":
         print("R) Registrar puntuaciones de equipo")
         print("L) Listar equipos y su puntuación por fase")
@@ -22,9 +24,6 @@ def printLeeOpcMenu():
             
         match opcion:
             case "R":
-                listaInicial = [] #len(listaInicial) = 8, listaInicial = [[n1,n2,...n8], [p1, p2,...p8]]
-                listaSemifinal = [] #len(listaSemifinal) = 4 [[n1, n2,...n4], [p1, p2,...p4]]
-                listaFinal = [] #len(listaInicial) = 2 [[n1, n2], [p1, p2]]
                 fase = cuálEsLaFase()
                 datosEquipos = registroPuntuaciones(fase)
                 listaInicial.append(datosEquipos[0])

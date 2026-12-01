@@ -4,6 +4,7 @@ def printLeeOpcMenu():
     while opcion != "Z":
         print("A. Crear tabla n x n")
         print("B. Mostrar tabla")
+        print("C. Mostrar tabla por columnas")
         print("Z. Para salir")
         opcion = input("Dime una de las opciones (A, B, Z):").upper()
         while opcion != "A" and opcion != "B" and opcion != "Z":
@@ -41,6 +42,6 @@ def mostrarMatrizMultiplicada(filaMultiplicada):
     for i in range (len(filaMultiplicada)):
         fila = filaMultiplicada[i]
         print(fila)
-            
+
 printLeeOpcMenu()
 print("Saliendo")

@@ -1,0 +1,25 @@
+CREATE TABLE EMPLEADOS (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(50),
+    apellido VARCHAR(50),
+    puesto VARCHAR(50),
+    salario DECIMAL(10, 2),
+    comision DECIMAL(10, 2),
+    fecha_alta DATE
+);
+
+-- 4. Insertar datos de prueba estratégicos
+INSERT INTO EMPLEADOS (nombre, apellido, puesto, salario, comision, fecha_alta) VALUES 
+('Juan', 'Pérez', 'Programador', 2400.00, NULL, '2020-01-15'),
+('Ana', 'García', 'Ventas', 3200.50, 500.00, '2021-05-10'),
+('Luis', 'Sánchez', 'Programador', 1800.00, 0.00, '2022-03-22'),
+('María', 'Rodríguez', 'Directora', 4500.00, NULL, '2015-11-05'),
+('Carlos', 'Gómez', 'Ventas', 2100.00, 300.00, '2021-05-25'),
+('Elena', 'Martín', 'Becario', 1000.00, 0.00, '2023-08-14'),
+('Roberto', 'Díaz', 'Programador', 2600.00, 150.00, '2019-02-01'),
+('Miguel', 'Torres', 'Analista', 3000.00, 100.00, '2020-06-30'),
+('Laura', 'Ruiz', 'Marketing', 2950.00, NULL, '2021-12-12'),
+('Alberto', 'Álvarez', 'Programador', 2550.00, NULL, '2019-09-10'),
+('Sofía', 'López', 'Soporte', 1600.00, 0.00, '2018-07-20'),
+('Carmen', 'Vega', 'RRHH', 1950.00, NULL, '2022-03-05'),
+('David', 'Muñoz', 'Ventas', 2250.00, NULL, '2023-04-02');
