@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 30px auto;
+        }
+        div {
+            width: 300px;
+            height: 180px;
+            border: 1px solid black;
+            padding: 5px;
+            font-size: 10px;
+        }
+        #colombia {
+            background: linear-gradient(
+                to bottom,
+                yellow 0%, yellow 33.3%,
+                blue 33.3%, blue 66.6%,
+                red 66.6%, red 100%
+            );
+        }
+        #francia {
+            background: linear-gradient(
+                to right,
+                red 0%, red 33.3%,
+                white 33.3%, white 66.6%,
+                blue 66.6%, blue 100%
+            );
+        }
+        #italia {
+            background: linear-gradient(
+                to right,
+                green 0%, green 33.3%,
+                white 33.3%, white 66.6%,
+                red 66.6%, red 100%
+            );
+        }
+        #alemania {
+            color: white;
+            background: linear-gradient(
+                to bottom,
+                black 0%, black 33.3%,
+                red 33.3%, red 66.6%,
+                yellow 66.6%, yellow 100%
+            );
+        }
+        #japon {
+            background: radial-gradient(
+                circle,
+                red 0%, red 32%,
+                white 32.5%, white 100%
+            );
+        }
+        #polonia {
+            background: linear-gradient(
+                to bottom,
+                white 0%, white 50%,
+                red 50%, red 100%
+            );
+        }
+    </style>
+</head>
+<body>
+    <div id="colombia"> colombia </div>
+    <div id="francia"> francia </div>
+    <div id="italia"> italia </div>
+    <div id="alemania"> alemania </div>
+    <div id="japon"> japón </div>
+    <div id="polonia"> polonia </div>
+</body>
+</html>
