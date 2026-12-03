@@ -1,6 +1,6 @@
 #Apartado 2
 
-def mostrar_menu (listaSindicatosMenu, listaVotosMenu):
+def mostrar_menu (listaSindicatos, listaVotos):
     print("===ELECCIONES SINDICALES===")
     print("1. Registrar votos")
     print("2. Sindicato más votado")
@@ -19,7 +19,7 @@ def mostrar_menu (listaSindicatosMenu, listaVotosMenu):
     match opcion:
         case 1:
             print("Registrando")
-            registro = registrar_votos(listaSindicatosMenu, listaVotosMenu)
+            registro = registrar_votos(listaSindicatos, listaVotos)
             listaSindicatos = registro[0]
             listaVotos = registro[1]
         case 2:
@@ -27,7 +27,7 @@ def mostrar_menu (listaSindicatosMenu, listaVotosMenu):
         case 3:
             print("Presentando resultados agrupados")
 
-    return opcion
+    return [opcion, listaSindicatos, listaVotos]
 
 def registrar_votos (listaSindicatos, listaVotos):
     nombreSindicato = input("Dime el nombre del sindicato:")
@@ -43,5 +43,8 @@ listaSindicatos = []
 listaVotos = []
 
 while opcion >= 0:
-    opcion = mostrar_menu(listaSindicatos, listaVotos)
+    resultado = mostrar_menu(listaSindicatos, listaVotos)
+    opcion = resultado[0]
+    listaSindicatos = resultado[1]
+    listaVotos = resultado[2]
 print("Fin del programa")

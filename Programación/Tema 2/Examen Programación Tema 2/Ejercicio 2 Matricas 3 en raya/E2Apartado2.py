@@ -29,23 +29,29 @@ def mostrar_tablero(t):
         filaPrint = ""
 
 def colocar (t, fila, columna, ficha):
-    colocado = True
-    if t[fila][columna] == "-" and (t[fila] < len(t) or t[fila][columna] < len(t[fila])) and colocado:
+    colocado = False
+    if t[fila] < len(t) or t[fila][columna] < len(t[fila]):
+        if t[fila][columna] == "-":
             t[fila][columna] == ficha
             colocado = True
-            print(colocado)
-    elif t[fila][columna] != "-" and not colocado:
-        colocado = False
-        print(colocado)
-        print("Ocupada")
-    elif t[fila] < len(t) or t[fila][columna] < len(t[fila]) and not colocado:
-        colocado = False
-        print(colocado)
-        print("Fuera")
+    return colocado
 
-    barrita = "-"
-    for i in range (len(t)):
-        fila = t[i]
-        for j in range (3):
-            fila.append(barrita)
-    
+#    colocado = True
+#    if t[fila][columna] == "-" and (t[fila] < len(t) or t[fila][columna] < len(t[fila])) and colocado:
+#            t[fila][columna] == ficha
+#            colocado = True
+#            print(colocado)
+#    elif t[fila][columna] != "-" and not colocado:
+#        colocado = False
+#        print(colocado)
+#        print("Ocupada")
+#    elif t[fila] < len(t) or t[fila][columna] < len(t[fila]) and not colocado:
+#        colocado = False
+#        print(colocado)
+#        print("Fuera")
+#
+#    barrita = "-"
+#    for i in range (len(t)):
+#        fila = t[i]
+#        for j in range (3):
+#            fila.append(barrita)
