@@ -15,7 +15,7 @@ def mas_votado (listaSindicatos, listaVotos):
     while j < len(listaVotosUsar):
         if votosMax < listaVotosUsar[j]:
             votosMax = listaVotosUsar[j]
-            sindicatoMaxMax = listaSindicatosUsar[j]
+            sindicatoMax = listaSindicatosUsar[j]
         j += 1
     listaMásVotado[0][0] = sindicatoMax           
     listaMásVotado[1][0] = votosMax
