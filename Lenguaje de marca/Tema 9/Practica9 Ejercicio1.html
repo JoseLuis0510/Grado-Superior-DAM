@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        div {
+            width: 100%;
+            max-width: 720px;
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background-image: url(img/ejercicio1.png);
+            background-size: 100;
+            background-position: 0% 50%;
+            animation: moverFondo 8s ease-in-out infinite alternate;
+        }
+        div p {
+            margin: 0;
+            color: white;
+            font-weight: bold;
+            animation: entrarTexto 1s ease-out forwards;
+        }
+        @keyframes moverFondo {
+            0% {
+                background-position: 0% 50%;
+            }
+            100% {
+                background-position: 100% 50%;
+            }
+        }
+
+        @keyframes entrarTexto {
+            0% {
+                transform: translateX(-100%);
+            }
+            100% {
+                transform: translateX(0);
+            }
+        }
+
+    </style>
+</html>
+<body>
+    <div>
+        <p> CURSOS DE DESARROLLO WEB </p>
+    </div>
+</body>
+</html>
