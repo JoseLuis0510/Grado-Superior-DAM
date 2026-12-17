@@ -1,6 +1,6 @@
-package BoletínJava1;
+package BoletínJava2;
 
-public class Tarea3BoletínJava1 {
+public class Tarea3BoletínJava2 {
     static void main() {
         int x = 15;
         int y = 10;
