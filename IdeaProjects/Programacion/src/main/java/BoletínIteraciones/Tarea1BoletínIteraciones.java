@@ -13,7 +13,7 @@ public class Tarea1BoletínIteraciones {
         String nombreAlumnoFinal = "";
 
         if (grupo.equals("A")) {
-            for (int i = 0; i < 5; i++){
+            for (int i = 0; i < 5; i++) {
                 System.out.println("Dime el nombre del alumno:");
                 String nombreAlumno = escaner.nextLine();
 
@@ -37,7 +37,7 @@ public class Tarea1BoletínIteraciones {
             }
         }
         if (grupo.equals("B")) {
-            for (int i = 0; i < 8; i++){
+            for (int i = 0; i < 8; i++) {
                 System.out.println("Dime el nombre del alumno:");
                 String nombreAlumno = escaner.nextLine();
 
@@ -61,7 +61,7 @@ public class Tarea1BoletínIteraciones {
             }
         }
         if (grupo.equals("C")) {
-            for (int i = 0; i < 1; i++){
+            for (int i = 0; i < 1; i++) {
                 System.out.println("Dime el nombre del alumno:");
                 String nombreAlumno = escaner.nextLine();
 
@@ -85,7 +85,7 @@ public class Tarea1BoletínIteraciones {
             }
         }
         if (grupo.equals("D")) {
-            for (int i = 0; i < 9; i++){
+            for (int i = 0; i < 9; i++) {
                 System.out.println("Dime el nombre del alumno:");
                 String nombreAlumno = escaner.nextLine();
 

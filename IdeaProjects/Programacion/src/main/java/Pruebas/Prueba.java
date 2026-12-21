@@ -10,7 +10,7 @@ public class Prueba {
 
         int contador2 = 10;
         int numero2 = 4;
-        contador2 =+ numero2;
+        contador2 = +numero2;
         System.out.println(contador2);
 
         int contador3 = 10;
@@ -20,7 +20,7 @@ public class Prueba {
 
         int contador4 = 10;
         int numero4 = 4;
-        contador4 =- numero4;
+        contador4 = -numero4;
         System.out.println(contador4);
     }
 }

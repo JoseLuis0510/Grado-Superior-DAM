@@ -1,7 +1,6 @@
 package BoletínJava2;
 
 import java.util.Scanner;
-import java.util.TreeMap;
 
 public class Tarea8BoletínJava2 {
     static void main() {
@@ -15,9 +14,7 @@ public class Tarea8BoletínJava2 {
 
             if (edad < 0) {
                 sigue = false;
-            }
-
-            else {
+            } else {
                 if (edad > 60) {
                     descuento = 0.3F;
                 }

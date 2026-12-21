@@ -5,7 +5,7 @@ public class Tarea3BoletínJava2 {
         int x = 15;
         int y = 10;
         x += y;
-        y =+ 5;
+        y = +5;
         System.out.println("x = " + x);
         System.out.println("y = " + y);
     }
